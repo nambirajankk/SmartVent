@@ -15,6 +15,9 @@ SmartVent is an ESP8266-based intelligent ventilation system that automatically 
 - **Fault Handling:** Provides fallback operation during sensor faults.
 
 ## System Overview
+### System Architecture
+
+![SmartVent System Architecture](assets/diagrams/smartvent-system-architecture.png)
 
 SmartVent consists of three main subsystems:
 
