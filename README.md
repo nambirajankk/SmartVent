@@ -1,50 +1,55 @@
 # SmartVent
+
 ### Humidity-Responsive Smart Ventilation with RPM-Based Mechanical Fault Detection
 
-SmartVent is an ESP8266-based intelligent ventilation system that automatically adjusts fan speed according to ambient humidity while monitoring electrical current and fan RPM to identify abnormal mechanical operation.
+SmartVent is an ESP8266-based intelligent ventilation system that automatically regulates fan speed according to ambient humidity. It also monitors electrical current and fan RPM to detect potential mechanical abnormalities.
 
-## Key Features
+## Features
 
-- **Automatic Ventilation:** Adjusts fan speed based on real-time humidity measurements.
-- **Manual Control:** Allows users to control fan operation through a web dashboard.
-- **RPM Monitoring:** Tracks fan speed using tachometer feedback.
-- **Mechanical Fault Detection:** Identifies potential fan blockage and abnormal operating conditions using RPM and current measurements.
-- **Current Monitoring:** Measures real-time fan current using an ACS712 sensor.
-- **Cloud Connectivity:** Uses Firebase Realtime Database for remote monitoring and control.
-- **Fault Handling:** Includes sensor-fault fallback behavior to maintain ventilation.
+- **Automatic Ventilation:** Adjusts fan speed based on real-time humidity.
+- **Manual Control:** Provides fan control through a web dashboard.
+- **RPM Monitoring:** Measures fan speed using tachometer feedback.
+- **Mechanical Fault Detection:** Identifies potential fan blockage using RPM and current measurements.
+- **Current Monitoring:** Tracks fan current using an ACS712 sensor.
+- **Cloud Connectivity:** Integrates with Firebase Realtime Database.
+- **Fault Handling:** Provides fallback operation during sensor faults.
 
-## System Architecture
+## System Overview
 
-The system consists of three main parts:
+SmartVent consists of three main subsystems:
 
-1. **Embedded Hardware:** ESP8266, DHT22, ACS712, and a tachometer-equipped DC fan.
-2. **Firmware:** Handles sensor acquisition, fan-speed control, RPM measurement, fault detection, and Firebase communication.
-3. **Web Dashboard:** Displays live sensor readings, fan status, diagnostics, energy information, and event history.
+1. **Hardware:** ESP8266, DHT22, ACS712, DC fan and tachometer feedback.
+2. **Firmware:** Sensor acquisition, PWM fan control, RPM monitoring, fault detection and cloud communication.
+3. **Web Dashboard:** Real-time monitoring, manual control, diagnostics, energy information and event history.
+
+For more details, see [System Architecture](docs/system-architecture.md).
 
 ## Hardware Components
 
-| Component | Purpose |
+| Component | Function |
 |---|---|
 | ESP8266 NodeMCU | Main controller |
 | DHT22 | Temperature and humidity sensing |
 | ACS712 5A | Current measurement |
 | 12V DC fan | Ventilation |
-| Tachometer feedback | RPM measurement |
+| Tachometer | RPM feedback |
 | DC-DC converter | Power regulation |
 
-## Software and Technologies
+## Technologies Used
 
-- Arduino Framework
-- PlatformIO
-- ESP8266 Wi-Fi
-- Firebase Realtime Database
-- HTML, CSS and JavaScript
-- Chart.js
+- **Embedded:** Arduino Framework, PlatformIO, ESP8266
+- **Cloud:** Firebase Realtime Database
+- **Frontend:** HTML, CSS, JavaScript
+- **Visualization:** Chart.js
 
 ## Repository Structure
 
 ```text
 SmartVent/
+├── assets/
+│   └── images/
+├── docs/
+│   └── system-architecture.md
 ├── firmware/
 │   ├── include/
 │   │   └── secrets.example.h
@@ -59,8 +64,18 @@ SmartVent/
 
 ## Firmware Setup
 
-Refer to [`firmware/README.md`](firmware/README.md) for firmware configuration and build instructions.
+The ESP8266 firmware and configuration instructions are available in the [`firmware`](firmware/) directory.
+
+Refer to the [Firmware README](firmware/README.md) for setup and build instructions.
 
 ## Web Dashboard
 
-The web dashboard provides real-time monitoring, fan control, diagnostics, and event history.
+The SmartVent web dashboard provides:
+
+- Real-time environmental and electrical monitoring.
+- Automatic and manual fan control.
+- Fan diagnosis and fault notifications.
+- Energy monitoring and event history.
+
+The dashboard is available through GitHub Pages.
+
