@@ -1,0 +1,12 @@
+# Private credentials
+include/secrets.h
+
+# PlatformIO build files
+.pio/
+
+# VS Code workspace files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
