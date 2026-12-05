@@ -50,7 +50,16 @@ For more details, see [System Architecture](docs/system-architecture.md).
 ```text
 SmartVent/
 ├── assets/
-│   └── images/
+│   ├── css/
+│   │   └── style.css
+│   ├── diagrams/
+│   │   └── smartvent-system-architecture.png
+│   ├── images/
+│   │   ├── Complete SmartVent prototype.jpeg
+│   │   ├── SmartVent Dashboard.png
+│   │   └── README.md
+│   └── js/
+│       └── app.js
 ├── docs/
 │   └── system-architecture.md
 ├── firmware/
